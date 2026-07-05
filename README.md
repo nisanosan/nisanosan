@@ -6,4 +6,4 @@ For now, I do things that an unemployed CS grad (because I had the terrible misf
 
 Like messing with Linux, **was** using NeoVim (then my senses and logic came back... and left... and came back again), and ***absolutely working on an actual productive project!*** 😃
 
-![Anime Shrug](./osaka-joe-rogan.gif)
+![Osaka and Joe Rogan Funny GIF](./osaka-joe-rogan.gif)
